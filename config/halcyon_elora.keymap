@@ -81,7 +81,7 @@
 //                   |     |     |     |     |      |   |     |     |       |      |     |
             bindings = <
 &trans     &trans   &trans   &trans    &trans    &trans                                  &trans      &trans     &trans           &trans     &trans         &trans
-&trans     &trans   &trans   &trans    &trans    &trans                                  &kp HOME   &kp PG_DN   &kp PG_UP           &kp END    &kp K_VOL_UP   &kp DEL
+&trans     &trans   &trans   &trans    &kp LA(F4)    &trans                                  &kp HOME   &kp PG_DN   &kp PG_UP           &kp END    &kp K_VOL_UP   &kp DEL
 &trans     &kp LGUI &kp LALT &kp LCTRL &kp LSHFT &trans                                  &kp LEFT   &kp DOWN   &kp UP         &kp RIGHT  &kp K_VOL_DN   &kp INS
 &trans     &trans   &trans   &trans    &trans    &trans &trans &kp SLCK    &trans &trans &kp C_PAUSE &kp K_PREV &kp K_PLAY_PAUSE &kp K_NEXT &kp K_MUTE     &kp PSCRN
                              &trans    &trans    &trans &trans &trans      &trans &trans &trans      &trans     &trans
